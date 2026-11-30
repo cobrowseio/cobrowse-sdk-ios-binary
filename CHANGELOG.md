@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [3.20.1](https://github.com/cobrowseio/cobrowse-sdk-ios-binary/releases/tag/v3.20.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* stop() before start() no longer deregisters the device
+* stop() calls its completion when registration is off
+
 ## [3.20.0](https://github.com/cobrowseio/cobrowse-sdk-ios-binary/releases/tag/v3.20.0) (2026-11-18)
 
 

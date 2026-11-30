@@ -131,6 +131,10 @@ static NSString* _Nonnull const CBIODeviceNameKey = @"device_name";
 
 /// Same as ``CobrowseIO/stop`` but takes a callback so you are notified when the stop is completed.
 ///
+/// The callback is called on the main thread once Cobrowse has stopped. When a device has to be
+/// deregistered (started with ``CobrowseIO/registration`` on) that is after the server replies or the
+/// request fails; otherwise (not started, or ``CobrowseIO/registration`` off) before this method returns.
+///
 /// - See: ``CobrowseIO/start``
 -(nonnull instancetype) stop: (void (^_Nonnull)(NSError* _Nullable err)) callback;
 

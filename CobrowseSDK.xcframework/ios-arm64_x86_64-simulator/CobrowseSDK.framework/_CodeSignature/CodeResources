@@ -66,7 +66,7 @@
 		</data>
 		<key>Headers/CobrowseIO.h</key>
 		<data>
-		hmv4HRr10TVc0/LzuBOlyuf6DmA=
+		ArB+ZaracQWDSZ0mSQgz8nRym8Q=
 		</data>
 		<key>Headers/CobrowseIODelegate.h</key>
 		<data>
@@ -98,11 +98,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		EYH5b1rrki8tAMVRVZxtohYyNvs=
+		uatwwtBB2Ivzn4x4MhKZHzum6C4=
 		</data>
 		<key>Modules/CobrowseSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		obxF/BjomWEWO9ctsfT6uQ5gGBk=
+		w497sUSmOJY0Qktdn9eBRg5ry+U=
 		</data>
 		<key>Modules/CobrowseSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -118,11 +118,11 @@
 		</data>
 		<key>Modules/CobrowseSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		wtMgH9V9cpO48RtPg+nV9Fez8Lk=
+		eduyjtI/mvjO4BfXsvt7T9d8HPA=
 		</data>
 		<key>Modules/CobrowseSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		obxF/BjomWEWO9ctsfT6uQ5gGBk=
+		w497sUSmOJY0Qktdn9eBRg5ry+U=
 		</data>
 		<key>Modules/CobrowseSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -138,7 +138,7 @@
 		</data>
 		<key>Modules/CobrowseSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		Vg/D3gQuuB6af5RTfFoZkHTXt/U=
+		SuortUCM7aAgU/snj5N4WqQVNwc=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -166,7 +166,7 @@
 		</data>
 		<key>webViewRedaction.build.js</key>
 		<data>
-		Ogz5BFCw211GRbvvZDS3h0UOPfY=
+		a2iD5dV1kXqjYzOkCfzoX813W9g=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -280,7 +280,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			0KySZhKqzxG+oKQRvun3ROmpi16rRd6F0aOjL0zLcMs=
+			qERbxlYPHJ22g4Om0AkB6Otm1dXzicKB2mhSwfx8k5c=
 			</data>
 		</dict>
 		<key>Headers/CobrowseIODelegate.h</key>
@@ -336,7 +336,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			FIN841AGpy+ssnzfzwo7+QumWuVB79hIc7SdkASlQjo=
+			LuUGfi906lV38eBwZbZCsPxqsTZXeuL5N2OdvbOrC20=
 			</data>
 		</dict>
 		<key>Modules/CobrowseSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -364,14 +364,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			b4leuQ2DGwcrQIBq2CGIsH8C1TKhNDqV9lekudFNTk4=
+			lk9eJiHxShcXYeWUGti/yf+gGe6fglslBGTRvoYBvds=
 			</data>
 		</dict>
 		<key>Modules/CobrowseSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			FIN841AGpy+ssnzfzwo7+QumWuVB79hIc7SdkASlQjo=
+			LuUGfi906lV38eBwZbZCsPxqsTZXeuL5N2OdvbOrC20=
 			</data>
 		</dict>
 		<key>Modules/CobrowseSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -399,7 +399,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			cMA708/79zpH/D/5/Vhd+x9W7gHN/a21pHKf+TTScnQ=
+			XrVZ91eNGsrdaAwpdh/Xkc2bC2Q7grGotytqiWAB880=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -448,7 +448,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			N1nV/U0SdA29D66ksmdpjPhpyh4IgGBw15nlWeZvK2M=
+			3eRHIwlqTgaaS0IhwjqT0Ichj50RozhbbyXg5/Z3nDQ=
 			</data>
 		</dict>
 	</dict>
