@@ -37,4 +37,5 @@ Any questions at all? Please email us directly at [hello@cobrowse.io](mailto:hel
 
 ## Requirements
 
-* iOS 11.0 or later
+* iOS 15.0 or later
+* macOS 13.0 or later
