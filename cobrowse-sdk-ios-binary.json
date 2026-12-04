@@ -1,4 +1,5 @@
 {
+  "3.20.2": "https://github.com/cobrowseio/cobrowse-sdk-ios-binary/releases/download/v3.20.2/CobrowseSDK.framework.zip?alt=https://github.com/cobrowseio/cobrowse-sdk-ios-binary/releases/download/v3.20.2/CobrowseSDK.xcframework.zip",
   "3.20.1": "https://github.com/cobrowseio/cobrowse-sdk-ios-binary/releases/download/v3.20.1/CobrowseSDK.framework.zip?alt=https://github.com/cobrowseio/cobrowse-sdk-ios-binary/releases/download/v3.20.1/CobrowseSDK.xcframework.zip",
   "3.20.0": "https://github.com/cobrowseio/cobrowse-sdk-ios-binary/releases/download/v3.20.0/CobrowseSDK.framework.zip?alt=https://github.com/cobrowseio/cobrowse-sdk-ios-binary/releases/download/v3.20.0/CobrowseSDK.xcframework.zip",
   "3.19.8": "https://github.com/cobrowseio/cobrowse-sdk-ios-binary/releases/download/v3.19.8/CobrowseSDK.framework.zip?alt=https://github.com/cobrowseio/cobrowse-sdk-ios-binary/releases/download/v3.19.8/CobrowseSDK.xcframework.zip",
