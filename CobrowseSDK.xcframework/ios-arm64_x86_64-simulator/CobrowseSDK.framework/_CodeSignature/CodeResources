@@ -98,11 +98,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		WRGl6V072kqLewdhF6ZoSfrxxjw=
+		ozcjW7wy9+jp+rt2R5sKIoECslU=
 		</data>
 		<key>Modules/CobrowseSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		BO9N8o23UZLNC4mgzP1hml4tVKw=
+		pMF8vW65IWEe0c/0Fked+BmGkKA=
 		</data>
 		<key>Modules/CobrowseSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -118,11 +118,11 @@
 		</data>
 		<key>Modules/CobrowseSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		JGXltY3H927dWzgwuYSpMUvuF+8=
+		o5SCM9/DcdyLcMAeXrL+zCCswW4=
 		</data>
 		<key>Modules/CobrowseSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		BO9N8o23UZLNC4mgzP1hml4tVKw=
+		pMF8vW65IWEe0c/0Fked+BmGkKA=
 		</data>
 		<key>Modules/CobrowseSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -138,7 +138,7 @@
 		</data>
 		<key>Modules/CobrowseSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		Jeo2s0YgphlzIAPA1fhJT6DUjCw=
+		pvuAFWg4fuMthx8TmLfRkN0AkvE=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -166,7 +166,7 @@
 		</data>
 		<key>webViewRedaction.build.js</key>
 		<data>
-		h6AfLphARtg8T1v0zRep8BrkJug=
+		2FQYv2gAOfvOakqRtx1toe9W48U=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -336,7 +336,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			jjK2IdT/U8GUC1I3gJJRthvJoebQhJmpIY4VoD3gI4s=
+			+GoDZFpWGufQaCH5X6k5y8dGzHqoS1nMY+99imwtU5o=
 			</data>
 		</dict>
 		<key>Modules/CobrowseSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -364,14 +364,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			OR/vQGIUfwMwhMjrdsO1gAFF3ujtaO7qiRpi8Rv8rzA=
+			S+cXEzl/k+iUrn2BxCRyqN0ckBAXTwihWiPrG3KegTg=
 			</data>
 		</dict>
 		<key>Modules/CobrowseSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jjK2IdT/U8GUC1I3gJJRthvJoebQhJmpIY4VoD3gI4s=
+			+GoDZFpWGufQaCH5X6k5y8dGzHqoS1nMY+99imwtU5o=
 			</data>
 		</dict>
 		<key>Modules/CobrowseSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -399,7 +399,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			UDvpMQkdcCwN8PqNchD5+tWTShVkX7Hpopdzbf6I+sk=
+			9x6YkCBNKJE8SXJPsStiZuwFTMgSEGEj8WZHUACLpOc=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -448,7 +448,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			CkIEYoRBZ+jYFygbQ0g0U6KOmSx9cTSRenuOYIGeCbE=
+			cRYMCivp7cclFXp2emTtUj3eSDKAA2QdXpGrVo3jIrM=
 			</data>
 		</dict>
 	</dict>

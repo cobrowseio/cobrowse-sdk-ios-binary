@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [3.20.3](https://github.com/cobrowseio/cobrowse-sdk-ios-binary/releases/tag/v3.20.3) (2026-12-16)
+
+
+### Bug Fixes
+
+* crash when a web view outlives its navigation delegate
+* ignore annotations and remote control events that don't name an agent
+
 ### [3.20.2](https://github.com/cobrowseio/cobrowse-sdk-ios-binary/releases/tag/v3.20.2) (2026-12-04)
 
 
