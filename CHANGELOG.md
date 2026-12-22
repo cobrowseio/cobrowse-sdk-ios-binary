@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [3.20.4](https://github.com/cobrowseio/cobrowse-sdk-ios-binary/releases/tag/v3.20.4) (2026-12-22)
+
+
+### Bug Fixes
+
+* remote taps inside React Native native-stack screens stay pressed on iOS 26
+
 ### [3.20.3](https://github.com/cobrowseio/cobrowse-sdk-ios-binary/releases/tag/v3.20.3) (2026-12-16)
 
 
